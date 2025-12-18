@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-neutral-200;
+  }
+  
+  body {
+    @apply bg-white text-neutral-900 antialiased;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply px-6 py-3 bg-primary-600 text-white rounded-lg font-medium 
+           hover:bg-primary-700 active:bg-primary-800 
+           transition-colors duration-300 
+           shadow-md hover:shadow-lg;
+  }
+
+  .btn-secondary {
+    @apply px-6 py-3 bg-secondary-600 text-white rounded-lg font-medium 
+           hover:bg-secondary-700 active:bg-secondary-800 
+           transition-colors duration-300 
+           shadow-md hover:shadow-lg;
+  }
+
+  .btn-outline {
+    @apply px-6 py-3 border-2 border-primary-600 text-primary-600 rounded-lg font-medium 
+           hover:bg-primary-50 active:bg-primary-100 
+           transition-colors duration-300;
+  }
+
+  .card {
+    @apply bg-white rounded-xl shadow-md overflow-hidden 
+           transition-all duration-300;
+  }
+
+  .card-hover {
+    @apply hover:shadow-2xl hover:-translate-y-1;
+  }
+
+  .tech-badge {
+    @apply px-3 py-1 bg-primary-100 text-primary-700 rounded-full text-sm font-medium;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-primary-600 to-secondary-600;
+  }
+}
+

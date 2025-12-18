@@ -1,0 +1,93 @@
+[
+  {
+    "id": "ecommerce-platform",
+    "title": "E-Commerce Platform",
+    "shortDescription": "A full-stack e-commerce solution with payment integration and admin dashboard",
+    "description": "A comprehensive e-commerce platform built with modern web technologies. Features include user authentication, product catalog management, shopping cart functionality, secure payment processing, order tracking, and an admin dashboard for inventory management. The platform is fully responsive and optimized for performance.",
+    "image": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&h=600&fit=crop",
+    "images": [
+      "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1556740758-90de374c12ad?w=800&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1556742502-ec7c0e9f34b1?w=800&h=600&fit=crop"
+    ],
+    "technologies": ["React", "Node.js", "MongoDB", "Stripe", "Express", "Tailwind CSS"],
+    "category": "Web Application",
+    "featured": true,
+    "links": {
+      "github": "https://github.com/example/ecommerce-platform",
+      "live": "https://ecommerce-demo.example.com",
+      "demo": "https://demo.ecommerce.example.com"
+    }
+  },
+  {
+    "id": "task-management-app",
+    "title": "Task Management App",
+    "shortDescription": "Collaborative task management with real-time updates and team collaboration",
+    "description": "A modern task management application designed for teams. Features include real-time collaboration, drag-and-drop task organization, project boards, team member assignments, deadline tracking, and progress visualization. Built with a focus on user experience and productivity.",
+    "image": "https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=800&h=600&fit=crop",
+    "images": [
+      "https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=800&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=800&h=600&fit=crop"
+    ],
+    "technologies": ["React", "TypeScript", "Firebase", "Material-UI", "Redux"],
+    "category": "Web Application",
+    "featured": true,
+    "links": {
+      "github": "https://github.com/example/task-manager",
+      "live": "https://taskmanager.example.com"
+    }
+  },
+  {
+    "id": "weather-dashboard",
+    "title": "Weather Dashboard",
+    "shortDescription": "Beautiful weather dashboard with forecasts and interactive maps",
+    "description": "An elegant weather dashboard that provides detailed weather information, 7-day forecasts, hourly predictions, and interactive weather maps. Features include location-based weather, weather alerts, and beautiful data visualizations. The interface is intuitive and works seamlessly across all devices.",
+    "image": "https://images.unsplash.com/photo-1504608524841-42fe6f032b4b?w=800&h=600&fit=crop",
+    "images": [
+      "https://images.unsplash.com/photo-1504608524841-42fe6f032b4b?w=800&h=600&fit=crop"
+    ],
+    "technologies": ["Vue.js", "OpenWeather API", "Chart.js", "CSS3"],
+    "category": "Web Application",
+    "featured": false,
+    "links": {
+      "github": "https://github.com/example/weather-dashboard",
+      "live": "https://weather.example.com"
+    }
+  },
+  {
+    "id": "mobile-fitness-app",
+    "title": "Fitness Tracker Mobile App",
+    "shortDescription": "Cross-platform mobile app for tracking workouts and fitness goals",
+    "description": "A comprehensive fitness tracking mobile application built with React Native. Features include workout logging, progress tracking, nutrition tracking, social features, and integration with wearable devices. The app provides personalized workout recommendations and detailed analytics to help users achieve their fitness goals.",
+    "image": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&h=600&fit=crop",
+    "images": [
+      "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=800&h=600&fit=crop"
+    ],
+    "technologies": ["React Native", "Firebase", "Redux", "Expo"],
+    "category": "Mobile Application",
+    "featured": true,
+    "links": {
+      "github": "https://github.com/example/fitness-app",
+      "live": "https://apps.apple.com/example/fitness-tracker"
+    }
+  },
+  {
+    "id": "data-visualization-tool",
+    "title": "Data Visualization Tool",
+    "shortDescription": "Interactive data visualization platform with multiple chart types",
+    "description": "A powerful data visualization tool that allows users to create interactive charts and dashboards from their data. Supports multiple chart types including line, bar, pie, scatter, and heat maps. Features include data import/export, real-time updates, collaborative editing, and customizable themes. Perfect for business intelligence and analytics.",
+    "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=600&fit=crop",
+    "images": [
+      "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=600&fit=crop"
+    ],
+    "technologies": ["D3.js", "React", "Python", "Flask", "PostgreSQL"],
+    "category": "Data Visualization",
+    "featured": false,
+    "links": {
+      "github": "https://github.com/example/data-viz-tool",
+      "live": "https://dataviz.example.com"
+    }
+  }
+]
+
