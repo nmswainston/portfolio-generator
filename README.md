@@ -1,54 +1,51 @@
 # Portfolio Generator
 
-A tool that generates a portfolio site from structured data — fill in your info, get a portfolio.
+A tool that generates a complete portfolio site from structured data — fill in your info, get a portfolio.
 
-## Overview
+## Problem
 
-Portfolio Generator takes user-provided content (projects, bio, skills, links) and generates a complete, styled portfolio site. Great for developers who want a polished portfolio without hand-coding everything from scratch.
+Developers spend hours building their portfolio from scratch when they'd rather be building real projects. Generic templates don't reflect personal style, and custom builds take too long.
+
+## Solution
+
+Portfolio Generator takes user-provided content — projects, bio, skills, links — and generates a complete, styled portfolio site automatically. The result is a unique portfolio without the build time.
+
+## Screenshots
+
+> *Add 2–4 screenshots here*
 
 ## Tech Stack
 
 - TypeScript
 - Vite
 - Tailwind CSS
-- PostCSS
 
-## Getting Started
+## Features
 
-### Prerequisites
+- Data-driven portfolio generation from structured input
+- Live preview during development
+- Responsive, clean output design
+- Customizable color scheme and typography via Tailwind config
+- Static site output — deploy anywhere
 
-- Node.js 18+
-- npm
-
-### Installation
+## Installation
 
 ```bash
 npm install
-```
-
-### Development
-
-```bash
 npm run dev
 ```
 
-### Build
+## Lessons Learned
 
-```bash
-npm run build
-```
+- Separating content from presentation makes a template genuinely reusable
+- Data-driven component design in React is more powerful than it looks for generative UIs
+- Giving users a live preview dramatically lowers the friction of filling in their info
 
-## Project Structure
+## Future Improvements
 
-```
-src/         # Generator logic, templates, and UI
-```
-
-## Usage
-
-1. Fill in your details in the configuration file or through the UI
-2. Preview the generated portfolio live with `npm run dev`
-3. Run `npm run build` to export the static site
+- Multiple visual themes to choose from
+- Export directly to a custom domain
+- GitHub integration to auto-populate projects from pinned repos
 
 ---
 
